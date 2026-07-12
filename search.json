@@ -22,16 +22,9 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "about me",
+    "title": "Aria Takahashi",
     "section": "",
-    "text": "MarkDown Basics"
-  },
-  {
-    "objectID": "index.html#title-2-header",
-    "href": "index.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics"
+    "text": "About Me\nI am a computer science student and AI / Machine Learning Engineer focused on building practical AI systems for real-world workflows. My experience includes LLM-powered medical automation, browser-operating AI agents, NLP classifiers, and production machine learning systems.\nThis portfolio highlights my data science, machine learning, full-stack, and project work.\n\n\n\n\n Back to top"
   },
   {
     "objectID": "Cleansing_Projects/project2.html",
@@ -188,14 +181,22 @@
     "href": "Cleansing_Exploration/project1.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top"
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Data Exploration",
+      "Project 1"
+    ]
   },
   {
     "objectID": "Cleansing_Exploration/project5.html",
     "href": "Cleansing_Exploration/project5.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top"
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Data Exploration",
+      "Project 5"
+    ]
   },
   {
     "objectID": "Competition/project2.html",
@@ -277,21 +278,33 @@
     "href": "Cleansing_Exploration/project4.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top"
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Data Exploration",
+      "Project 4"
+    ]
   },
   {
     "objectID": "Cleansing_Exploration/project3.html",
     "href": "Cleansing_Exploration/project3.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top"
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Data Exploration",
+      "Project 3"
+    ]
   },
   {
     "objectID": "Cleansing_Exploration/project2.html",
     "href": "Cleansing_Exploration/project2.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top"
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Data Exploration",
+      "Project 2"
+    ]
   },
   {
     "objectID": "Machine_Learning/project4.html",
@@ -446,43 +459,36 @@
   {
     "objectID": "resume.html",
     "href": "resume.html",
-    "title": "Isaac Newtons’s CV",
+    "title": "Aria Takahashi’s Resume",
     "section": "",
-    "text": "Physicist, Mathematician, Cambridge professor.\n\nisaac@applesdofall.org | My wikipedia page  | Download PDF\n\n\n\nStanding on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples.\n\n\n\n\n1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow\n\n\n\n\n2012 President, Royal Society, London, UK\nAssociate, French Academy of Science, Paris, France\n\n\n\n\n\n\n1669 Newton Sir I, De analysi per æquationes numero terminorum infinitas.\n1669 Lectiones opticæ.\netc. etc. etc.\n\n\n\n2012 Infinitesimal calculus for solutions to physics problems, SMBC patent 001\n\n\n\n\n1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
+    "text": "AI / Machine Learning Engineer\n\naria.tk06@gmail.com | (080) 7697-6190 | LinkedIn\n\n\n\nAI / Machine Learning Engineer with experience building production AI systems, LLM-powered medical automation, browser-operating AI agents, and NLP models. Shipped two production LLM-based models at Mercari that decreased false positives and false negatives by 67-75%, and optimized AI workflows at Matsuo Institute by reducing processing costs by 75% and accelerating EMR automation by 6x. Passionate about building scalable AI systems for real-world applications.\n\n\n\nApril 2025 - Present Bachelor of Science in Computer Science, Brigham Young University - Idaho\n\nIdaho, US\n\n\n\n\nDec 2024 - Present AI Engineer Intern, Matsuo Institute\n\nRemote\nReduced EMR automation cost by 75% while maintaining processing speed by redesigning speech recognition workflows into parallel batch processing for doctor-patient conversation transcription.\nAccelerated EMR automation workflows by approximately 6x by optimizing OCR frequency in screen navigation and improving GUI-based auto-input pipelines for structured medical record entry.\nReduced browser-agent execution time by approximately 67% and cut per-task cost by 50% while maintaining 100% success rate by optimizing reusable workflow execution and running ablation experiments across model choice and saved history length.\n\nFeb 2024 - Dec 2025 Analyst, Global Career Community\n\nRemote\nGenerated JPY 1M in revenue and achieved 95.3% participant satisfaction by launching a strategic partnership with KPMG and co-organizing recruitment events for over 200 students.\nConnected 100+ students with professionals from GAFAM and other leading companies by managing one-on-one mentorship matching, expanding career opportunities and professional networks.\nImproved brand consistency and online engagement by evaluating social media channels and official websites and developing a unified messaging strategy.\n\nAug 2025 - Sep 2025 Machine Learning Engineer Intern, Mercari Inc.\n\nTokyo, Japan\nReduced false positives and false negatives by 67-75% and shipped two LLM-based models by developing NLP classifiers for prohibited job listing detection using LightGBM, BERT, and LLMs.\nImproved model performance on highly imbalanced policy-violation data by executing end-to-end ML experimentation, TF-IDF feature engineering, hyperparameter tuning, and prompt optimization.\nStrengthened evaluation reliability by identifying mislabeled test examples and correcting benchmark data before comparing model performance across statistical, neural, and LLM-based approaches.\n\n\n\n\n\nHTML/CSS\nJavaScript\nTypeScript\nPython\nAI and Machine Learning\nNLP\nLLMs\nGitHub"
   },
   {
-    "objectID": "resume.html#currently",
-    "href": "resume.html#currently",
-    "title": "Isaac Newtons’s CV",
+    "objectID": "resume.html#summary",
+    "href": "resume.html#summary",
+    "title": "Aria Takahashi’s Resume",
     "section": "",
-    "text": "Standing on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples."
+    "text": "AI / Machine Learning Engineer with experience building production AI systems, LLM-powered medical automation, browser-operating AI agents, and NLP models. Shipped two production LLM-based models at Mercari that decreased false positives and false negatives by 67-75%, and optimized AI workflows at Matsuo Institute by reducing processing costs by 75% and accelerating EMR automation by 6x. Passionate about building scalable AI systems for real-world applications."
   },
   {
     "objectID": "resume.html#education",
     "href": "resume.html#education",
-    "title": "Isaac Newtons’s CV",
+    "title": "Aria Takahashi’s Resume",
     "section": "",
-    "text": "1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow"
+    "text": "April 2025 - Present Bachelor of Science in Computer Science, Brigham Young University - Idaho\n\nIdaho, US"
   },
   {
-    "objectID": "resume.html#awards",
-    "href": "resume.html#awards",
-    "title": "Isaac Newtons’s CV",
+    "objectID": "resume.html#experience",
+    "href": "resume.html#experience",
+    "title": "Aria Takahashi’s Resume",
     "section": "",
-    "text": "2012 President, Royal Society, London, UK\nAssociate, French Academy of Science, Paris, France"
+    "text": "Dec 2024 - Present AI Engineer Intern, Matsuo Institute\n\nRemote\nReduced EMR automation cost by 75% while maintaining processing speed by redesigning speech recognition workflows into parallel batch processing for doctor-patient conversation transcription.\nAccelerated EMR automation workflows by approximately 6x by optimizing OCR frequency in screen navigation and improving GUI-based auto-input pipelines for structured medical record entry.\nReduced browser-agent execution time by approximately 67% and cut per-task cost by 50% while maintaining 100% success rate by optimizing reusable workflow execution and running ablation experiments across model choice and saved history length.\n\nFeb 2024 - Dec 2025 Analyst, Global Career Community\n\nRemote\nGenerated JPY 1M in revenue and achieved 95.3% participant satisfaction by launching a strategic partnership with KPMG and co-organizing recruitment events for over 200 students.\nConnected 100+ students with professionals from GAFAM and other leading companies by managing one-on-one mentorship matching, expanding career opportunities and professional networks.\nImproved brand consistency and online engagement by evaluating social media channels and official websites and developing a unified messaging strategy.\n\nAug 2025 - Sep 2025 Machine Learning Engineer Intern, Mercari Inc.\n\nTokyo, Japan\nReduced false positives and false negatives by 67-75% and shipped two LLM-based models by developing NLP classifiers for prohibited job listing detection using LightGBM, BERT, and LLMs.\nImproved model performance on highly imbalanced policy-violation data by executing end-to-end ML experimentation, TF-IDF feature engineering, hyperparameter tuning, and prompt optimization.\nStrengthened evaluation reliability by identifying mislabeled test examples and correcting benchmark data before comparing model performance across statistical, neural, and LLM-based approaches."
   },
   {
-    "objectID": "resume.html#publications",
-    "href": "resume.html#publications",
-    "title": "Isaac Newtons’s CV",
+    "objectID": "resume.html#skills",
+    "href": "resume.html#skills",
+    "title": "Aria Takahashi’s Resume",
     "section": "",
-    "text": "1669 Newton Sir I, De analysi per æquationes numero terminorum infinitas.\n1669 Lectiones opticæ.\netc. etc. etc.\n\n\n\n2012 Infinitesimal calculus for solutions to physics problems, SMBC patent 001"
-  },
-  {
-    "objectID": "resume.html#occupation",
-    "href": "resume.html#occupation",
-    "title": "Isaac Newtons’s CV",
-    "section": "",
-    "text": "1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
+    "text": "HTML/CSS\nJavaScript\nTypeScript\nPython\nAI and Machine Learning\nNLP\nLLMs\nGitHub"
   }
 ]
