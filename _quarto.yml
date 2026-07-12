@@ -2,18 +2,18 @@ project:
   type: website
 
 website:
-  title: "Your_Name - Data Science Portfolio"
+  title: "Aria Takahashi - Data Science Portfolio"
   favicon: Images/favicon.png
   back-to-top-navigation: true
-  repo-url: https://github.com/username/username.github.io
+  repo-url: https://github.com/aria00000/aria00000.github.io
   #repo-actions: [issue] #if you want to allow others to report issues on your site uncomment this line
 
   page-footer: 
     border: true
-    left: "Your_Name 2024©"
+    left: "Aria Takahashi 2024©"
     right: 
       - icon: linkedin
-        href: Your_LinkedIn_URL
+        href: https://www.linkedin.com/in/aria-takahashi-597b47271/
 
   navbar:
     background: primary
@@ -70,19 +70,19 @@ website:
           file: exploration.qmd
         - text: "---"
         - text: "Project 1"
-          file: Exploration_Projects/project1.qmd
+          file: Cleansing_Exploration/project1.qmd
         - text: "---"
         - text: "Project 2"
-          file: Exploration_Projects/project2.qmd
+          file: Cleansing_Exploration/project2.qmd
         - text: "---"
         - text: "Project 3"
-          file: Exploration_Projects/project3.qmd
+          file: Cleansing_Exploration/project3.qmd
         - text: "---"
         - text: "Project 4"
-          file: Exploration_Projects/project4.qmd
+          file: Cleansing_Exploration/project4.qmd
         - text: "---"
         - text: "Project 5"
-          file: Exploration_Projects/project5.qmd
+          file: Cleansing_Exploration/project5.qmd
         - text: "---"
     - title: "Story Telling"
       style: "docked"
@@ -182,6 +182,5 @@ format:
       #dark: [cosmo, theme-dark.scss]
     css: styles.css
     toc: true
-
 
 

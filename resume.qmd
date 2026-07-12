@@ -1,91 +1,65 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Aria Takahashi's Resume
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+
+# Aria Takahashi
+AI / Machine Learning Engineer
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-<!-- | <a href="https://yourusername.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a> -->
-| <a href="https://github.com/byuidatascience/datascience_portfolio/blob/gh-pages/resume.pdf">Download PDF</a>
+<a href="mailto:aria.tk06@gmail.com">aria.tk06@gmail.com</a>
+| <a href="tel:+818076976190">(080) 7697-6190</a>
+| <a href="https://www.linkedin.com/in/aria-takahashi-597b47271/">LinkedIn</a>
 </div>
 
 
-## Currently
+## Summary
 
-Standing on the shoulders of giants
-
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
+AI / Machine Learning Engineer with experience building production AI systems, LLM-powered medical automation, browser-operating AI agents, and NLP models. Shipped two production LLM-based models at Mercari that decreased false positives and false negatives by 67-75%, and optimized AI workflows at Matsuo Institute by reducing processing costs by 75% and accelerating EMR automation by 6x. Passionate about building scalable AI systems for real-world applications.
 
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`April 2025 - Present`
+__Bachelor of Science in Computer Science__, Brigham Young University - Idaho
 
-`June 1661 - now`
-__Trinity College, Cambridge__
-
-- Sizar
-
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
+- Idaho, US
 
 
+## Experience
 
-## Awards
+`Dec 2024 - Present`
+__AI Engineer Intern__, Matsuo Institute
 
-`2012`
-President, *Royal Society*, London, UK
+- Remote
+- Reduced EMR automation cost by 75% while maintaining processing speed by redesigning speech recognition workflows into parallel batch processing for doctor-patient conversation transcription.
+- Accelerated EMR automation workflows by approximately 6x by optimizing OCR frequency in screen navigation and improving GUI-based auto-input pipelines for structured medical record entry.
+- Reduced browser-agent execution time by approximately 67% and cut per-task cost by 50% while maintaining 100% success rate by optimizing reusable workflow execution and running ablation experiments across model choice and saved history length.
 
-Associate, *French Academy of Science*, Paris, France
+`Feb 2024 - Dec 2025`
+__Analyst__, Global Career Community
 
+- Remote
+- Generated JPY 1M in revenue and achieved 95.3% participant satisfaction by launching a strategic partnership with KPMG and co-organizing recruitment events for over 200 students.
+- Connected 100+ students with professionals from GAFAM and other leading companies by managing one-on-one mentorship matching, expanding career opportunities and professional networks.
+- Improved brand consistency and online engagement by evaluating social media channels and official websites and developing a unified messaging strategy.
 
+`Aug 2025 - Sep 2025`
+__Machine Learning Engineer Intern__, Mercari Inc.
 
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+- Tokyo, Japan
+- Reduced false positives and false negatives by 67-75% and shipped two LLM-based models by developing NLP classifiers for prohibited job listing detection using LightGBM, BERT, and LLMs.
+- Improved model performance on highly imbalanced policy-violation data by executing end-to-end ML experimentation, TF-IDF feature engineering, hyperparameter tuning, and prompt optimization.
+- Strengthened evaluation reliability by identifying mislabeled test examples and correcting benchmark data before comparing model performance across statistical, neural, and LLM-based approaches.
 
 
-## Occupation
+## Skills
 
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
-
-<!-- ### Footer
-
-Last updated: May 2013 -->
+- HTML/CSS
+- JavaScript
+- TypeScript
+- Python
+- AI and Machine Learning
+- NLP
+- LLMs
+- GitHub

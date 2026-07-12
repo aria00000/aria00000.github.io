@@ -1,10 +1,11 @@
 ---
-title: "about me"
-subtitle: "my data science portfolio"
+title: "Aria Takahashi"
+subtitle: "Data Science Portfolio"
 # use quarto markdown to 
 ---
 
-# Title 1 Header
-## Title 2 Header
+# About Me
 
-[MarkDown Basics](https://quarto.org/docs/authoring/markdown-basics.html#links-images)
+I am a computer science student and AI / Machine Learning Engineer focused on building practical AI systems for real-world workflows. My experience includes LLM-powered medical automation, browser-operating AI agents, NLP classifiers, and production machine learning systems.
+
+This portfolio highlights my data science, machine learning, full-stack, and project work.
